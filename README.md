@@ -162,3 +162,12 @@ pip install frida-tools volatility3
 ## License
 
 MIT
+
+## Star History
+
+<a href="https://www.star-history.com/?repos=opencue%2Fawesome-clis&amp;type=date">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=opencue/awesome-clis&amp;type=Date&amp;theme=dark">
+    <img alt="GitHub Star History for opencue/awesome-clis" src="https://api.star-history.com/svg?repos=opencue/awesome-clis&amp;type=Date">
+  </picture>
+</a>
